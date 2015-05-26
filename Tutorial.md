@@ -74,3 +74,30 @@ Any programming language wouldn't be complete without user input! The way we do 
     print "You said you are `response`. I am also `response`!"
 
 The bot will ask you how you are feeling today, and will tell you how you felt and say that it feels the same way.
+
+## Conditionals
+
+With your WelcomeBot script, you realize if you input `bad`, your robot will also say it feels bad. You don't want this to happen because you want your robot to be happy! To do this, you use the `if` statement, which can compare things and if it is true, run a block of code. Let's see this in action:
+
+    println "Hello! My name is WelcomeBot, how are you today?"
+    string response = @input
+    if(`response` == "upset") {
+        print "Aww :( That's unfortunate, I am feeling happy though!"
+        stop 0
+    }
+    print "You said you are `response`. I am also `response`!"
+
+This will check to see if the user feels upset, and if so, it will print a different phrase. Instead of continuing with the script, it will reach the `stop` keyword, which will literally stop the script right there, with an error code of `0`. An error code of 0 means the program ran successfully, and is implied at the end of your script even if you don't put `stop 0` at the end.
+
+Conditionals can also be used with numbers. Look at the following example:
+
+    integer x = 30
+    integer y = 15
+    integer z = x / y
+    if(z != 2) {
+        print "Math is broken!"
+        stop 1
+    }
+    print "The universe is safe"
+
+Will print out `The universe is safe` because `30` divided by `15` is indeed `2`, so the if statement is false. Had the answer not been `2`, the program would have printed out `Math is broken!` and stop the program with an exit code of `1`, which means the program did not exit successfully.
