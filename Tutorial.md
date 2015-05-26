@@ -61,4 +61,4 @@ Next, we can use the `+` operator to do addition. We can make another variable w
 
     integer c = `a` + `b`
 
-Now `c` has the value `63`. You might be curious to what the ` symbols are for. This is used to tell DPL that you want to substitute that for the variable with that name. Without it, `c` would hold the *string* value `a + b`, which would throw an error.
+Now `c` has the value `63`. You might be curious to what the \` symbols are for. This is used to tell DPL that you want to substitute that for the variable with that name. Without it, `c` would hold the *string* value `a + b`, which would throw an error.
