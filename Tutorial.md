@@ -9,7 +9,7 @@ DPL is a language designed in Java (compiled with Java 8), packed in a JAR file.
 
 Let's say you want to print something on the screen. By using DPL, this is super easy. Simply use this statement:
 
-`print "Hello, World!"`
+    print "Hello, World!"
 
 This will print out `Hello, World!` in console. If you're new to programming, you may be confused about the double quotes around the message. This is to denote a *string*, or basically a bunch of characters. In DPL, they are optional, and will be shown in this tutorial.
 
@@ -46,4 +46,19 @@ But you get this result in console: `Hello, World!How are you?I am doing well, t
     I am doing well, thank you very much.
     
 
-Awesome!
+## Variables
+
+Variables are easy to use in DPL. Modeled after C/Java variable declarations, you declare a variable like this:
+
+    type name = value
+
+There are three types of variables in DPL, `string`, `integer`, and `double`. A string would be similar to what we have been covering with our `print` and `println` statements, an integer can be any *non-decimal* value from -2^31 to 2^31-1, and a double can be any *non-decimal or decimal* value. Let's make an example. We take 2 numbers, and add them together. First, we must make 2 variables:
+
+    integer a = 21
+    integer b = 42
+
+Next, we can use the `+` operator to do addition. We can make another variable with the combined value.
+
+    integer c = `a` + `b`
+
+Now `c` has the value `63`. You might be curious to what the ` symbols are for. This is used to tell DPL that you want to substitute that for the variable with that name. Without it, `c` would hold the *string* value `a + b`, which would throw an error.
