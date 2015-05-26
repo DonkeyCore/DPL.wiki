@@ -61,4 +61,16 @@ Next, we can use the `+` operator to do addition. We can make another variable w
 
     integer c = `a` + `b`
 
-Now `c` has the value `63`. You might be curious to what the \` symbols are for. This is used to tell DPL that you want to substitute that for the variable with that name. Without it, `c` would hold the *string* value `a + b`, which would throw an error.
+Now `c` has the value `63`. You might be curious to what the \` (grave) symbols are for. This is used to tell DPL that you want to substitute that for the variable with that name. Without it, `c` would hold the *string* value `a + b`, which would throw an error. As you would think, you are able to print this variable on the screen, using the same method we used earlier using the \` symbols:
+
+    print "`a` + `b` = `c`"
+
+## User Input
+
+Any programming language wouldn't be complete without user input! The way we do this in DPL is with a statement called `@input`. Here is how we can set it up:
+
+    println "Hello! My name is WelcomeBot, how are you today?"
+    string response = @input
+    print "You said you are `response`. I am also `response`!"
+
+The bot will ask you how you are feeling today, and will tell you how you felt and say that it feels the same way.
